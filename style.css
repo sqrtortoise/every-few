@@ -1,0 +1,20 @@
+/* Flat colours, as in the app. Nothing moves and nothing loads from elsewhere. */
+@font-face { font-family: Fraunces; src: url(Fraunces.ttf); font-weight: 100 900; font-display: swap; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { --side: clamp(24px, 6vw, 72px); margin: 0; min-height: 100vh; background: var(--ground); color: var(--ink); font: 500 1.125rem/1.5 Fraunces, Georgia, serif; font-feature-settings: "lnum"; overflow-wrap: break-word; }
+.help { --ground: #e3d6f2; --ink: #3b2352; }
+.privacy { --ground: #a9d6f5; --ink: #12324f; }
+a { color: inherit; text-underline-offset: .15em; }
+a:focus-visible { outline: 3px solid; outline-offset: 3px; }
+
+/* The strip is the icon's purple. */
+nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 24px; padding: 14px var(--side); background: #624c77; color: #f0e8f8; font-weight: 600; }
+nav span { display: flex; align-items: center; gap: 14px; font-size: 1.375rem; letter-spacing: -.01em; }
+nav img { display: block; width: auto; height: 44px; }
+nav a { padding: 10px 0; }
+
+main { max-width: calc(40rem + 2 * var(--side)); padding: 32px var(--side) 72px; }
+h1 { margin: 0 0 16px; font-size: clamp(2.2rem, 5vw, 3.1rem); font-weight: 600; line-height: 1.05; letter-spacing: -.02em; }
+h2 { margin: 32px 0 4px; font-size: 1.375rem; font-weight: 600; line-height: 1.25; letter-spacing: -.01em; }
+p { margin: 0 0 12px; }
